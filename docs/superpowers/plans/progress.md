@@ -5,4 +5,4 @@
 - [x] tests pass
 
 ## plan2.md
-- [ ] ThumbCounter.update dans code/thumb_detector.py
+- [x] ThumbCounter.update dans code/thumb_detector.py - implémentation avec historique et publication conditionnelle
