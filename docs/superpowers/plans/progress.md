@@ -1,7 +1,7 @@
 # Progress
 
 ## plan1.md
-- [ ] is_thumb_extended dans code/thumb_detector.py
+- [x] is_thumb_extended dans code/thumb_detector.py - implémentation basée sur la croissance des distances au poignet
 
 ## plan2.md
 - [ ] ThumbCounter.update dans code/thumb_detector.py
